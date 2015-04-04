@@ -59,7 +59,7 @@ HTTPServer s = new HTTPServer(1700, settings);
 s.run(); // Run the server
 ```
 
-### Quick use of a crypted WebDAV server
+### Quick use of a encrypted WebDAV server
 ```java
 LocalCryptedResourceManager.loadCipherCrypter(ICrypter.Algorithm.AES_ECB_PKCS5Padding);
 LocalCryptedResourceManager.setKey("<my password>");
