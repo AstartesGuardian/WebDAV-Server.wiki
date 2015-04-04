@@ -14,7 +14,7 @@ This project has for final aim to create a server able to store and protect file
 ## Modules
 ### Included
 * [1.0] Standard WebDAV server using a local folder
-* [1.0] Crypted WebDAV server using a local crypted folder
+* [1.0] Encrypted WebDAV server using a local encrypted folder
 
 ### Future
 * Virtual resources from XML file or a database
