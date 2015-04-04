@@ -18,7 +18,7 @@ First, you will have to import the class :
 ```java
 import webdav.server.standard.StandardResourceManager;
 ```
-Then, you will have to create the `HTTPServerSettings` instance for the `HTTPServer` with `StandardResourceManager.class`
+Then, you will have to create the `HTTPServerSettings` instance for the `HTTPServer` with `StandardResourceManager.class` :
 ```java
 HTTPServerSettings settings = new HTTPServerSettings(
   /* [...] */ StandardResourceManager.class /* [...] */
