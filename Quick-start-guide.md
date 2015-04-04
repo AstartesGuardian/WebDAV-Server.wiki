@@ -1,9 +1,11 @@
 # Quick start guide
 
+Even if the main purpose of the project is to create personal resource manager to fit the personal needs, there are resource managers already included in the project. This way, you can use them to test the server or to achieve your goal.
 
 ***
 
 ### Configure
+The class `HTTPServerSettings` allow you to configure the server. Every parameter is optional.
 ```java
 HTTPServerSettings settings = new HTTPServerSettings(
   <server_name = "WebDav Server">,
@@ -14,24 +16,37 @@ HTTPServerSettings settings = new HTTPServerSettings(
   <nb_request_max_by_tcp_connection = 100>
 );
 ```
-**Legend**
-<**description** = **defaultValue**>
+* Optional : <`description` = `defaultValue`>
+
 
 ### Constructor
 ```java
-HTTPServer server = new HTTPServer(<port>, <settings>);
+HTTPServer server = new HTTPServer(
+  <port>,
+  <settings>,
+  <use_SSL = false>,
+  <scan_port_if_specified_is_not_available = false>
+);
 ```
+* Optional : <`description` = `defaultValue`>
+* Required : <`description`>
+
 
 ### Run the server
+Blocking call :
 ```java
 server.run(); // blocking call
 ```
+Non-blocking call :
 ```java
 new Thread(server).start(); // asynchronous call
 ```
 
 
-### Fast use of a standard WebDAV server
+***
+
+
+### Quick use of a standard WebDAV server
 ```java
 HTTPServerSettings settings = new HTTPServerSettings(
   "WebDAV Server",
@@ -44,7 +59,7 @@ HTTPServer s = new HTTPServer(1700, settings);
 s.run(); // Run the server
 ```
 
-### Fast use of a crypted WebDAV server :
+### Quick use of a crypted WebDAV server
 ```java
 LocalCryptedResourceManager.loadCipherCrypter(ICrypter.Algorithm.AES_ECB_PKCS5Padding);
 LocalCryptedResourceManager.setKey("<my password>");
