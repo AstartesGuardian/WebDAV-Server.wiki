@@ -7,6 +7,7 @@ This project has for final aim to create a server able to store and protect file
 ## Versions
 **Stable:**
 no release yet
+
 **Unstable:**
 no release yet
 
@@ -23,13 +24,21 @@ no release yet
 
 ## Sources
 [1] [HTTP Extensions for Distributed Authoring -- WEBDAV](http://www.ietf.org/rfc/rfc2518.txt)
+
 [2] [WebDAV for Exchange Server 2003 - Microsoft](https://msdn.microsoft.com/en-us/library/ms876446(v=exchg.65).aspx)
+
 [3] [Datatypes for Web Distributed Authoring and Versioning (WebDAV)](https://tools.ietf.org/html/rfc4316)
+
 [4] [A Universally Unique IDentifier (UUID) URN Namespace](http://tools.ietf.org/html/rfc4122)
+
 [5] [Date and Time on the Internet: Timestamps](http://tools.ietf.org/html/rfc3339)
-[6] [HTTP Extensions for Web Distributed Authoring and Versioning (WebDAV)](http://www.webdav.org/specs/rfc4918.html)
+
+[6] [HTTP Extensions for Web Distributed Authoring and Versioning (WebDAV)] (http://www.webdav.org/specs/rfc4918.html)
+
 [7] [Hypertext Transfer Protocol -- HTTP/1.1 - Obsolete](https://tools.ietf.org/html/rfc2068)
+
 [8] [Hypertext Transfer Protocol -- HTTP/1.1](http://tools.ietf.org/html/rfc2616)
+
 
 ### Question
 In case of question, contact : 
