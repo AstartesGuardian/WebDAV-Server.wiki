@@ -7,7 +7,7 @@ It represents a normal way to access data. It can allow a user to share (unsecur
 ### Access to resources
 It access directly to resources on the root directory specified in the `HTTPServerSettings` instance.
 
-If the server receive `GET /public/chocolate.exe HTTP/1.1` and the `<resource_root>` used is `"D:\Documents\WebDAVServer"`, the resource will be `D:\Documents\WebDAVServer\public\chocolate.exe`.
+If the server receive `GET /public/chocolate.exe HTTP/1.1` and the `<resource_root>` used is `D:\Documents\WebDAVServer`, the resource will be `D:\Documents\WebDAVServer\public\chocolate.exe`.
 
 ### Classes
 * _webdav.server.standard._`StandardResource`
