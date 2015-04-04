@@ -4,16 +4,16 @@ It represents a normal way to access data. It can allow a user to share (unsecur
 
 ***
 
-## Access to resources
+### Access to resources
 It accesses directly to resources on the root directory specified in the `HTTPServerSettings` instance.
 
 If the server receive `GET /public/chocolate.exe HTTP/1.1` and the `<resource_root>` used is `D:\Documents\WebDAVServer`, the resource will be `D:\Documents\WebDAVServer\public\chocolate.exe`.
 
-## Classes
+### Classes
 * _webdav.server.standard._`StandardResource`
 * _webdav.server.standard._`StandardResourceManager`
 
-## How to use
+### How to use
 First, you will have to import the class :
 ```java
 import webdav.server.standard.StandardResourceManager;
@@ -26,7 +26,7 @@ HTTPServerSettings settings = new HTTPServerSettings(
 ```
 
 
-## Quick use of a standard WebDAV server
+### Quick use of a standard WebDAV server
 ```java
 HTTPServerSettings settings = new HTTPServerSettings(
   "WebDAV Server",
