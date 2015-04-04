@@ -1,8 +1,6 @@
 # WebDAV-Server community wiki
 
-This project has for final aim to create a server able to store and protect files from every kind of intruder and giving the power to manage those files as easily as it is possible on modern file systems.
-
-[[Quick start guide]]
+This project has for final aim to create a server able to store and protect files from every kind of intruder and giving the power to manage those files as easily as it is possible on modern file systems. To be quickly introduced to `How to use it` you can have a look to the [[Quick start guide|Quick start guide]].
 
 ***
 
