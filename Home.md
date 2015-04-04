@@ -6,12 +6,10 @@ This project has for final aim to create a server able to store and protect file
 
 ## Versions
 **Stable:**
-
-no release yet
+> No release yet
 
 **Unstable:**
-
-no release yet
+> No release yet
 
 ## Modules
 ### Included
@@ -25,22 +23,14 @@ no release yet
 * Complet the lock system
 
 ## Sources
-[1] [HTTP Extensions for Distributed Authoring -- WEBDAV](http://www.ietf.org/rfc/rfc2518.txt)
-
-[2] [WebDAV for Exchange Server 2003 - Microsoft](https://msdn.microsoft.com/en-us/library/ms876446(v=exchg.65).aspx)
-
-[3] [Datatypes for Web Distributed Authoring and Versioning (WebDAV)](https://tools.ietf.org/html/rfc4316)
-
-[4] [A Universally Unique IDentifier (UUID) URN Namespace](http://tools.ietf.org/html/rfc4122)
-
-[5] [Date and Time on the Internet: Timestamps](http://tools.ietf.org/html/rfc3339)
-
-[6] [HTTP Extensions for Web Distributed Authoring and Versioning (WebDAV)] (http://www.webdav.org/specs/rfc4918.html)
-
-[7] [Hypertext Transfer Protocol -- HTTP/1.1 - Obsolete](https://tools.ietf.org/html/rfc2068)
-
-[8] [Hypertext Transfer Protocol -- HTTP/1.1](http://tools.ietf.org/html/rfc2616)
-
+* [RFC 2068](https://tools.ietf.org/html/rfc2068) | Hypertext Transfer Protocol -- HTTP/1.1 - Obsolete
+* [RFC 2518](http://www.ietf.org/rfc/rfc2518.txt) | HTTP Extensions for Distributed Authoring -- WEBDAV
+* [RFC 2616](http://tools.ietf.org/html/rfc2616) | Hypertext Transfer Protocol -- HTTP/1.1
+* [RFC 3339](http://tools.ietf.org/html/rfc3339) | Date and Time on the Internet: Timestamps
+* [RFC 4122](http://tools.ietf.org/html/rfc4122) | A Universally Unique IDentifier (UUID) URN Namespace
+* [RFC 4316](https://tools.ietf.org/html/rfc4316) | Datatypes for Web Distributed Authoring and Versioning (WebDAV)
+* [RFC 4918](http://www.webdav.org/specs/rfc4918.html) | HTTP Extensions for Web Distributed Authoring and Versioning (WebDAV)
+* [Microsoft](https://msdn.microsoft.com/en-us/library/ms876446(v=exchg.65).aspx) | WebDAV for Exchange Server 2003 - Microsoft
 
 ### Question
 In case of question, contact : 
