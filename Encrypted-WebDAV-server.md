@@ -9,7 +9,7 @@ It accesses directly to resources on the root directory specified in the `HTTPSe
 
 If the server receive `GET /public/chocolate.exe HTTP/1.1` and the `<resource_root>` used is `D:\Documents\WebDAVServer`, the resource will be `D:\Documents\WebDAVServer\public\chocolate.exe`.
 
-Before every GET request, it will decrypt the content of the file and send it in the response of the request. It will do the same with the PUT request to keep it encrypted on the server and decrypted for the user.
+Before every GET request and POST request, it will decrypt the content of the file and send it in the response of the request. It will do the same with the PUT request to keep it encrypted on the server and decrypted for the user.
 
 
 ### Classes
