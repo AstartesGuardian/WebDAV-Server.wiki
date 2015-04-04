@@ -44,11 +44,13 @@ Different encryption/decryption algorithms can be found in the `enum` `ICrypter.
 * AES_CBC_PKCS5Padding
 * AES_ECB_NoPadding
 * AES_ECB_PKCS5Padding
+
 **DES**
 * DES_CBC_NoPadding
 * DES_CBC_PKCS5Padding
 * DES_ECB_NoPadding
 * DES_ECB_PKCS5Padding
+
 **DESede**
 * DESede_CBC_NoPadding
 * DESede_CBC_PKCS5Padding
