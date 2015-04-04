@@ -2,6 +2,8 @@
 
 This project has for final aim to create a server able to store and protect files from every kind of intruder and giving the power to manage those files as easily as it is possible on modern file systems.
 
+[[Quick start guide]]
+
 ***
 
 ## Versions
