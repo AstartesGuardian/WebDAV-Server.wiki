@@ -1,4 +1,4 @@
-# Quick start guide
+# Quick start guide<br>[![Warning](http://files.softicons.com/download/web-icons/web-red-buttons-by-axialis-team/png/24/Warning.png) Obsolete]
 
 Even if the main purpose of the project is to create personal resource manager to fit the personal needs, there are resource managers already included in the project. This way, you can use them to test the server or to achieve your goal.
 
