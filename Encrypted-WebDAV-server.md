@@ -1,4 +1,4 @@
-# Encrypted WebDAV server [![Warning](http://files.softicons.com/download/web-icons/web-red-buttons-by-axialis-team/png/24/Warning.png) Obsolete]
+# Encrypted WebDAV server<br>[![Warning](http://files.softicons.com/download/web-icons/web-red-buttons-by-axialis-team/png/24/Warning.png) Obsolete]
 
 ***
 
