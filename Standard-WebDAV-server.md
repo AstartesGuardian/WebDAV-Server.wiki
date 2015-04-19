@@ -1,4 +1,4 @@
-# Standard WebDAV server
+# Standard WebDAV server<br>[![Warning](http://files.softicons.com/download/web-icons/web-red-buttons-by-axialis-team/png/24/Warning.png) Obsolete]
 
 It represents a normal way to access data. It can allow a user to share (unsecured) a folder of the computer.
 
