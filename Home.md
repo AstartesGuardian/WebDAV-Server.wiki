@@ -6,21 +6,19 @@ This project has for final aim to create a server able to store and protect file
 
 ## Versions
 **Stable:**
-> No release yet
+> [[v1.0.0|https://github.com/AstartesGuardian/WebDAV-Server/releases/tag/v1.0.0]] | Beta Release
 
 **Unstable:**
-> No release yet
+> No unstable release
 
 ## Modules
 ### Included
-* [v1.0] [[Standard WebDAV server using a local folder|Standard WebDAV server]]
-* [v1.0] [[Encrypted WebDAV server using a local encrypted folder|Encrypted WebDAV server]]
+* [[Standard WebDAV server using a local folder|Standard WebDAV server]] | v1.0.0
+* [[Encrypted WebDAV server using a local encrypted folder|Encrypted WebDAV server]] | v1.0.0
 
 ### Future
-* Virtual resources from XML file or a database
 * Remote resources (on a remote machine, with a secured transfer)
 * Wrap a FTP server to allow FTP servers to be used on Windows as a local folder (FTP servers can't be used as WebDAV servers can be on Windows)
-* Complet the lock system
 
 ## Sources
 * [RFC 2068](https://tools.ietf.org/html/rfc2068) | Hypertext Transfer Protocol -- HTTP/1.1 - Obsolete
